@@ -43,4 +43,4 @@ def final_door(inventory):
         print("\nYou kicked the door and broke your toe. The ghost caught you. Game Over.")
 
 # Start the adventure
-start_game()
+start_game() 
