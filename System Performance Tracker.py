@@ -3,7 +3,7 @@ import time
 import os
 
 def monitor_system(threshold_cpu=80, threshold_ram=80):
-    print("--- SYSTEM HEALTH MONITOR (Press Ctrl+C to stop) ---")
+    print("- SYSTEM HEALTH MONITOR (Press Ctrl+C to stop) -")
     
     try:
         while True:
@@ -21,9 +21,9 @@ def monitor_system(threshold_cpu=80, threshold_ram=80):
 
             # 3. Alert Logic
             if cpu_usage > threshold_cpu:
-                print("⚠️ WARNING: High CPU usage detected!")
+                print("WARNING: High CPU usage detected!")
             if ram_usage > threshold_ram:
-                print("⚠️ WARNING: Running low on Memory!")
+                print("WARNING: Running low on Memory!")
 
             # Wait before checking again
             time.sleep(2)
