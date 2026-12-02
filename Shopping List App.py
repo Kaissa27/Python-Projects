@@ -1,9 +1,9 @@
 # Shopping List Application 
 
-# Step 1: Initialize an empty shopping list
+# Step 1:Initialize an empty shopping list
 shopping_list = []
 
-# Step 2: Define the main menu
+# Step 2:Define the main menu
 def show_menu():
   print("\n--- Shopping List Menu ---")
   print("1. View the shopping list")
