@@ -104,4 +104,4 @@ def run_navigation_test():
         print("Pathfinding Failure: Obstacles completely isolate the target point coordinates.")
 
 if __name__ == "__main__":
-    run_navigation_test() 
+    run_navigation_test()
