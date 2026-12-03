@@ -1,6 +1,6 @@
 import streamlit as st
 import random
-from datetime import datetime
+from datetime import datetime 
 
 # Caption templates
 CAPTION_TEMPLATES = {
