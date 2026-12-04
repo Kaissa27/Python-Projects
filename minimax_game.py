@@ -4,7 +4,7 @@ import copy
 class TicTacToeMatrix:
     """Manages the grid matrix state and evaluates tactical win states."""
     def __init__(self):
-        # Represent a 3x3 grid as a flat list of 9 elements
+        # Represent a 3x3 grid as a flat list of 9 elements 
         self.board = [" " for _ in range(9)]
         self.ai_marker = "O"
         self.human_marker = "X"
@@ -90,7 +90,7 @@ class TicTacToeMatrix:
 # =====================================================================
 def start_game_match():
     game = TicTacToeMatrix()
-    print("🤖 Unbeatable AI Matrix Engine Activated. Human Player: [X] | AI: [O]")
+    print("Unbeatable AI Matrix Engine Activated. Human Player: [X] | AI: [O]")
     game.print_board()
 
     while not game.is_board_full(game.board):
@@ -107,21 +107,21 @@ def start_game_match():
         game.print_board()
         
         if game.check_win_condition(game.board, game.human_marker):
-            print("🎉 Impossible achievement! Human wins.")
+            print("Impossible achievement! Human wins.")
             sys.exit()
             
         if game.is_board_full(game.board):
             break
 
         # --- AI TURN PHASE ---
-        print("🧠 AI is computing optimal matrix futures...")
+        print("AI is computing optimal matrix futures...")
         ai_choice = game.calculate_optimum_move()
         if ai_choice is not None:
             game.board[ai_choice] = game.ai_marker
             game.print_board()
             
         if game.check_win_condition(game.board, game.ai_marker):
-            print("💀 Match Terminated. AI Wins. The game logic is mathematically flawless.")
+            print("Match Terminated. AI Wins. The game logic is mathematically flawless.")
             sys.exit()
 
     print("🏁 Deadlock condition met. The match is a structural Draw.")
