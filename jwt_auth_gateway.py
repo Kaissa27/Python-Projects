@@ -1,6 +1,5 @@
 pip install cryptography
 
-
 import base64
 import hashlib
 import json
@@ -10,7 +9,7 @@ import time
 from cryptography.hazmat.primitives.asymmetric import padding, rsa
 from cryptography.hazmat.primitives import hashes
 
-# --- GLOBAL CONFIGURATION ---
+# - GLOBAL CONFIGURATION -
 USER_DATABASE = {}  # In-memory user table simulation
 
 
