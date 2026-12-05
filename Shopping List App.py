@@ -23,7 +23,7 @@ while True:
       print("Your shopping list is empty.")
     else:
       for index, item in enumerate(shopping_list):
-        print(f"{index + 1}. {item}")
+        print(f"{index + 1}. {item}") 
 
   elif choice == "2":
     item = input("Enter the item to add: ")
