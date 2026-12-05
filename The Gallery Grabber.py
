@@ -37,4 +37,4 @@ def download_images(url, folder_name):
         except Exception as e:
             print(f"Could not download image {i}: {e}")
 
-# download_images('https://www.example-photography-site.com', 'MyScrapedImages')
+# download_images('https://www.example-photography-site.com', 'MyScrapedImages') 
