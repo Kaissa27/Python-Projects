@@ -2,7 +2,7 @@ import sqlite3
 
 class LibraryDB:
     def __init__(self, db_name="library.db"):
-        # Connect to the database (it creates the file if it doesn't exist)
+        # Connect to the database (it creates the file if it doesn't exist) 
         self.conn = sqlite3.connect(db_name)
         self.cursor = self.conn.cursor()
         self.create_table()
