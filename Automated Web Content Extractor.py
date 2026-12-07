@@ -1,7 +1,7 @@
 import re 
 
 def scrape_simulation():
-    # Simulated HTML content (what you'd get from a website)
+    # Simulated HTML content (what you'd get from a website) 
     web_content = """
     <html>
         <body>
