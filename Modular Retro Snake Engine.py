@@ -2,7 +2,7 @@ import pygame
 import random 
 import sys
 
-pygame.init()
+pygame.init() 
 
 # Game Matrix Layout Settings
 CELL_SIZE = 20
