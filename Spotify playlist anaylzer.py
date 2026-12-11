@@ -1,7 +1,7 @@
 import streamlit as st
 import spotipy
 from spotipy.oauth2 import SpotifyOAuth
-import plotly.express as px
+import plotly.express as px 
 
 # Get these from Spotify Developer Dashboard
 CLIENT_ID = "YOUR_CLIENT_ID"
