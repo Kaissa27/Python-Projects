@@ -2,7 +2,7 @@ import pandas as pd
 from pathlib import Path
 import logging
 
-logging.basicConfig(level=logging.INFO, format='%(levelname)s: %(message)s')
+logging.basicConfig(level=logging.INFO, format='%(levelname)s: %(message)s') 
 
 def automate_data_entry(data: list, file_path: str):
     path = Path(file_path)
