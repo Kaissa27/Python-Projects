@@ -3,7 +3,8 @@ import hashlib
 import secrets
 import sys
 
-# --- SIMULATED ACTIVE DIRECTORY DATABASE ---
+# -SIMULATED ACTIVE DIRECTORY DATABASE 
+-
 # Domain Service Principal Names (SPNs) bound to specific domain accounts
 MOCK_SPN_DIRECTORY = [
     {
