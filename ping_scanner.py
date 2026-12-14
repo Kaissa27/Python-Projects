@@ -3,7 +3,7 @@ import platform
 import subprocess
 import sys
 
-# -CONFIGURATION-
+# - CONFIGURATION -
 # We will scan a local IP space (change this to match your authorized test subnet)
 SUBNET_PREFIX = "192.168.1."
 START_IP = 1
