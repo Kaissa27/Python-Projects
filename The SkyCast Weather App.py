@@ -42,4 +42,4 @@ result_label = tk.Label(root, text="Enter a city above", font=("Arial", 12),
                         bg="#1a1a1a", fg="#aaa")
 result_label.pack(pady=20)
 
-root.mainloop()
+root.mainloop() 
