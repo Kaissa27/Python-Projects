@@ -1,7 +1,7 @@
 import os
 
 def bulk_rename(folder_path, base_name):
-    # 1. Change to the target directory
+    # 1.Change to the target directory
     try:
         os.chdir(folder_path)
     except FileNotFoundError:
