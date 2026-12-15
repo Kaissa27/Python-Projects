@@ -14,7 +14,7 @@ def bulk_rename(folder_path, base_name):
 
     print(f"Renaming {len(files)} files...")
 
-    # 3. Loop with a counter
+    # 3.Loop with a counter
     for index, filename in enumerate(files, start=1):
         # Split the name and the extension (e.g., 'photo', '.jpg')
         extension = os.path.splitext(filename)[1]
@@ -28,4 +28,4 @@ def bulk_rename(folder_path, base_name):
         print(f"Renamed: {filename} -> {new_name}")
 
 # Example Usage:
-# bulk_rename("C:/Photos/Italy2024", "Italy_Vacation")
+# bulk_rename("C:/Photos/Italy2024", "Italy_Vacation") 
