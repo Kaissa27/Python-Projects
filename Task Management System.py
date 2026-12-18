@@ -1,4 +1,4 @@
-import sys 
+import sys
 
 def add_task(tasks):
     title = input("Task description: ").strip()
