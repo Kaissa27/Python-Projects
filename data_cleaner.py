@@ -10,7 +10,7 @@ def run_data_normalization():
         "RequestsProcessed": [1200, 0, 1200, np.nan, 850]
     }
 
-    # 1. Instantiate the structured Vectorized Matrix (DataFrame)
+    # 1.Instantiate the structured Vectorized Matrix (DataFrame)
     df = pd.DataFrame(raw_telemetry_logs)
     print("RAW UNSTRUCTURED MATRIX:")
     print(df, "\n")
