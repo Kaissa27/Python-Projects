@@ -1,4 +1,4 @@
-import os
+import os 
 
 def bulk_rename(folder_path, base_name):
     # 1.Change to the target directory
