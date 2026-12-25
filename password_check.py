@@ -1,5 +1,5 @@
 import math
-import re
+import re 
 import sys
 
 def calculate_entropy(password):
