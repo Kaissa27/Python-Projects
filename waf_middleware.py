@@ -3,7 +3,7 @@ import re
 import sys
 import urllib.parse
 
-# --- DEFENSIVE RULE MATCHING SIGNATURES ---
+# - DEFENSIVE RULE MATCHING SIGNATURES -
 # Regular expressions designed to catch common injection vectors
 INJECTION_SIGNATURES = {
     "SQL Injection (SQLi)": [
