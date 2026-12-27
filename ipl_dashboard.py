@@ -23,7 +23,7 @@ if team!= "ALL":
 if season!= "ALL":
     matches = matches[matches['season']==season]
 
-# --- KPIs ---
+# - KPIs -
 k1, k2, k3, k4 = st.columns(4)
 k1.metric("Total Matches", len(matches))
 k2.metric("Total Seasons", matches['season'].nunique())
