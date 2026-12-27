@@ -5,7 +5,7 @@ import schedule
 import time
 from plyer import notification
 
-DB = "manga_tracker.db"
+DB = "manga_tracker.db" 
 
 def init_db():
     conn = sqlite3.connect(DB)
