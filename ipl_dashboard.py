@@ -5,7 +5,7 @@ import plotly.express as px
 st.set_page_config(page_title="IPL Analytics", layout="wide")
 st.title(" IPL Analytics Dashboard - 2008 to 2024")
 
-@st.cache_data
+@st.cache_data 
 def load_data():
     matches = pd.read_csv("matches.csv")
     deliveries = pd.read_csv("deliveries.csv")
@@ -13,7 +13,7 @@ def load_data():
 
 matches, deliveries = load_data()
 
-# --- SIDEBAR ---
+# - SIDEBAR -
 st.sidebar.header("Filters")
 team = st.sidebar.selectbox("Select Team", ["ALL"] + sorted(matches['team1'].unique().tolist()))
 season = st.sidebar.selectbox("Season", ["ALL"] + sorted(matches['season'].unique().tolist(), reverse=True))
