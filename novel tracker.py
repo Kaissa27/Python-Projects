@@ -24,7 +24,7 @@ def add_manga():
     c.execute("INSERT INTO manga (title, url, current_ch) VALUES (?,?,?)", (title, url, ch))
     conn.commit()
     conn.close()
-    print(f"✅ Added {title}")
+    print(f" Added {title}")
 
 def check_updates():
     conn = sqlite3.connect(DB)
