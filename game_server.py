@@ -4,7 +4,7 @@ import json
 HOST = "127.0.0.1"
 PORT = 5555
 
-# Global server-side state repository tracking player coordinates 
+# Global server-side state repository tracking player coordinates
 game_state = {}
 connected_clients = set()
 
