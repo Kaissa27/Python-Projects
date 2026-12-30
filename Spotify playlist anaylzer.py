@@ -1,5 +1,5 @@
 import streamlit as st
-import spotipy
+import spotipy 
 from spotipy.oauth2 import SpotifyOAuth
 import plotly.express as px 
 
@@ -13,7 +13,7 @@ sp = spotipy.Spotify(auth_manager=SpotifyOAuth(
     client_id=CLIENT_ID, client_secret=CLIENT_SECRET,
     redirect_uri=REDIRECT_URI, scope=scope))
 
-st.title("🎵 Spotify Playlist Analyzer")
+st.title("Spotify Playlist Analyzer")
 
 if st.button("Connect Spotify"):
     results = sp.current_user_top_artists(limit=10)
