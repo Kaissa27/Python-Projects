@@ -8,7 +8,7 @@ def download_video(url):
     with yt_dlp.YoutubeDL(ydl_opts) as ydl:
         ydl.download([url])
 
-import customtkinter as ctk
+import customtkinter as ctk 
 import threading
 import yt_dlp
 
