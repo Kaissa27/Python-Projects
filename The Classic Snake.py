@@ -3,7 +3,7 @@ import time
 import random
 
 # Initialize Pygame
-pygame.init()
+pygame.init() 
 
 # Setup screen
 width, height = 600, 400
