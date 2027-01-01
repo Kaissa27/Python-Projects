@@ -5,21 +5,21 @@ from datetime import datetime
 # Caption templates
 CAPTION_TEMPLATES = {
     "food": [
-        "Kolkata cravings hit different 🤤 {topic}",
+        "Kolkata cravings hit different  {topic}",
         "POV: You found the best {topic} in Kolkata",
-        "Adding this to my food diary 📖 {topic}",
-        "Cheap, tasty, Kolkata approved ✨ {topic}",
+        "Adding this to my food diary  {topic}",
+        "Cheap, tasty, Kolkata approved  {topic}",
         "Tag someone who needs to try this {topic} with you!"
     ],
     "travel": [
-        "Collecting moments, not things ✈️ {topic}",
+        "Collecting moments, not things  {topic}",
         "Lost in {topic} and loving it",
         "Wanderlust level: 100 {topic}",
         "New city, new memories {topic}",
         "This is my happy place: {topic}"
     ],
     "lifestyle": [
-        "Just me and my {topic} era 💫",
+        "Just me and my {topic} era ",
         "Romanticizing the little things: {topic}",
         "Soft life, good vibes {topic}",
         "That {topic} feeling",
@@ -50,24 +50,24 @@ def generate_hashtags(topic, niche):
     hashtags = random.sample(niche_tags, 10) + random.sample(general_tags, 10)
     return ["#" + topic.replace(" ", "")] + hashtags
 
-st.title("📱 Caption + Hashtag Generator")
+st.title(" Caption + Hashtag Generator")
 st.write("For Instagram & Threads")
 
 topic = st.text_input("Enter your post topic:", placeholder="e.g. food vlog Kolkata, sunset beach")
 niche = st.selectbox("Pick niche:", ["food", "travel", "lifestyle", "general"])
 
-if st.button("Generate 🚀"):
+if st.button("Generate "):
     if topic:
-        st.subheader("✨ 5 Caption Ideas")
+        st.subheader(" 5 Caption Ideas")
         captions = generate_captions(topic, niche)
         for i, cap in enumerate(captions, 1):
             st.text_area(f"Caption {i}", cap, height=70)
         
-        st.subheader("🏷️ 20 Hashtags")
+        st.subheader(" 20 Hashtags")
         hashtags = generate_hashtags(topic, niche)
         st.code(" ".join(hashtags))
         
-        st.subheader("⏰ Best Time to Post")
+        st.subheader("Best Time to Post")
         for platform, times in POSTING_TIMES.items():
             st.write(f"**{platform}**: {', '.join(times)}")
     else:
